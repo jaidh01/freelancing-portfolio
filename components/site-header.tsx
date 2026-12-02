@@ -95,7 +95,7 @@ export function SiteHeader() {
         <div className="flex shrink-0 items-center gap-2">
           <div className="hidden sm:block">
             <Link href="/contact" className="btn btn-primary !min-h-[42px]">
-              Start a Project
+              Let&apos;s Talk
               <ArrowUpRight size={15} strokeWidth={1.8} aria-hidden="true" />
             </Link>
           </div>
@@ -162,7 +162,7 @@ export function SiteHeader() {
 
             <div className="mt-8">
               <Link href="/contact" className="btn btn-primary w-full">
-                Start a Project
+                Let&apos;s Talk
                 <ArrowUpRight size={15} strokeWidth={1.8} />
               </Link>
             </div>

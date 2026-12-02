@@ -107,7 +107,7 @@ Edit `lib/projects.ts` and append an object to the `projects` array. The full sh
   overview:
     "A short overview used on the case-study page and in structured data.",
   cover: {
-    variant: "medical",
+    variant: "algo",
     alt: "Interface study for the A New Project case study"
   },
   technologies: ["TypeScript", "Python"],
@@ -149,7 +149,7 @@ Cover variants:
 | Variant | Use |
 | --- | --- |
 | `yoje` | The real yoga sample image |
-| `medical` | Green document-intelligence interface study |
+| `algo` | Dark algo-trading interface study |
 | `call` | Clay voice-interface study |
 | `dance` | Cobalt motion study |
 | `portfolio` | Warm website interface study |
@@ -157,6 +157,8 @@ Cover variants:
 For a real screenshot, add the file under `public/images/projects/` and extend `components/project-cover.tsx` with a new image-backed variant. Do not present an interface study as a product screenshot.
 
 Filter values must come from `projectFilters` in the same file. A project can belong to multiple filters.
+
+`coreLabel` and `techSection` are optional. Use them when the default “Core stack” / “Technologies used” presentation would misrepresent a project's scope or stage — for example, a pre-launch build that should be described by markets and testing status rather than a public technology stack.
 
 ---
 

@@ -17,7 +17,7 @@ const instrumentSerif = readFileSync(
 export async function GET(request: Request) {
   const { searchParams } = new URL(request.url);
   const title = (searchParams.get("title") ?? "Jai Dhingra").slice(0, 110);
-  const eyebrow = (searchParams.get("eyebrow") ?? "Digital product developer").slice(0, 60);
+  const eyebrow = (searchParams.get("eyebrow") ?? "Product builder").slice(0, 60);
   const isLong = title.length > 56;
   const isVeryLong = title.length > 80;
   const displayTitle = /[.!?]$/.test(title) ? title : `${title}.`;
@@ -145,7 +145,7 @@ export async function GET(request: Request) {
             fontWeight: 600
           }}
         >
-          <span>Digital product developer & technology partner</span>
+          <span>Product builder & technology partner</span>
           <span style={{ color: "#121311" }}>Websites · Software · AI</span>
         </div>
       </div>

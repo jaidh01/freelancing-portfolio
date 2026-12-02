@@ -185,7 +185,7 @@ Add an object to `services` in `lib/services.ts` with a unique `slug`. The page 
 Add an object to `projects` in `lib/projects.ts`. Choose a `cover.variant`:
 
 - `yoje` — uses the yoga sample image at `public/images/projects/yoje-sample.webp`
-- `medical`, `call`, `dance`, `portfolio` — rendered interface-study covers
+- `algo`, `call`, `dance`, `portfolio` — rendered interface-study covers
 
 The cover is a decorative composition with an accessible `aria-label`; it is not presented as a live screenshot. For real screenshots, add the files to `public/images/projects/` and extend `components/project-cover.tsx`.
 
@@ -410,7 +410,7 @@ Verified with direct requests:
 2. **Configure Resend and test a real enquiry.** This is the only way to confirm end-to-end delivery.
 3. **Verify the site in Google Search Console** and submit the sitemap.
 4. **Optionally enable analytics** by setting both analytics variables, then test Accept/Decline and the `Enquiry submitted` event.
-5. **Replace interface studies with real screenshots** when they are available. The medical, call assistant, dance and portfolio covers are intentionally labelled studies, not product screenshots.
+5. **Replace interface studies with real screenshots** when they are available. The algo trading, call assistant, dance and portfolio covers are intentionally labelled studies, not product screenshots.
 6. **Consider a durable rate limiter** if the contact endpoint is targeted. The current limiter is in memory and per instance.
 7. **Review content currency.** Confirm experience dates and resume-derived numbers in the About page before publishing.
 8. **No browser/unit test suite is committed.** Content validation and the SEO audit are committed scripts (`npm run validate:content`, `npm run seo:check`). The accessibility, interaction and API checks recorded below were run with axe-core and scripted browser/API requests. Add Playwright/Vitest for ongoing regression coverage if needed.

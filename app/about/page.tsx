@@ -140,7 +140,7 @@ export default function AboutPage() {
               name: siteConfig.name,
               url: `${siteConfig.url}/about`,
               image: `${siteConfig.url}/images/jai-dhingra.jpg`,
-              jobTitle: "Digital Product Developer & Technology Partner",
+              jobTitle: "Product builder & Technology Partner",
               description:
                 "Developer and AI engineer based in Jaipur, building websites, software and practical AI products.",
               email: siteConfig.email,
@@ -176,7 +176,7 @@ export default function AboutPage() {
             <div className="relative overflow-hidden rounded-[16px] border border-line bg-surface p-2">
               <div className="relative aspect-[4/5] overflow-hidden rounded-[10px]">
                 <Image
-                  src="/images/jai-dhingra.jpg"
+                  src="/images/jai-dhingra.png"
                   alt="Portrait of Jai Dhingra"
                   fill
                   priority

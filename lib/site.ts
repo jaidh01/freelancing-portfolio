@@ -6,7 +6,7 @@ export const siteConfig = {
   shortDescription:
     "Websites, custom software and AI-powered products — built properly, from first idea to launch and beyond.",
   url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://jaidhingra.netlify.app").replace(/\/$/, ""),
-  email: "jaidhingra402@gmail.com",
+  email: "jaidhingra001@gmail.com",
   phone: "+91 82792 17748",
   phoneHref: "tel:+918279217748",
   whatsapp: "https://wa.me/918279217748?text=Hi%20Jai%2C%20I%27d%20like%20to%20discuss%20a%20project.",

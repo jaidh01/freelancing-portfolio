@@ -11,7 +11,7 @@ const errors: string[] = [];
 const warnings: string[] = [];
 const publicDir = join(process.cwd(), "public");
 const validFilters = new Set(projectFilters.filter((filter) => filter !== "All"));
-const validCoverVariants = new Set(["yoje", "medical", "call", "dance", "portfolio"]);
+const validCoverVariants = new Set(["yoje", "algo", "call", "dance", "portfolio"]);
 const slugPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const isoDatePattern = /^\d{4}-\d{2}-\d{2}$/;
 

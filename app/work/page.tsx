@@ -15,7 +15,7 @@ import { StructuredData, breadcrumbStructuredData } from "@/components/structure
 export const metadata: Metadata = createPageMetadata({
   title: "Selected Work & Case Studies — Jai Dhingra",
   description:
-    "Selected development work across AI, computer vision, retrieval systems, voice interfaces and the web — documented through detailed case studies.",
+    "Selected development work across custom software, AI, computer vision, voice interfaces and the web — documented through detailed case studies.",
   path: "/work",
   eyebrow: "Selected work"
 });
@@ -68,9 +68,9 @@ export default async function WorkPage({ searchParams }: WorkPageProps) {
           </div>
           <div className="hero-reveal hero-reveal-delay-2 lg:pb-2">
             <p className="max-w-[430px] text-[14px] leading-[1.8] text-muted">
-              Projects across computer vision, retrieval-augmented generation, voice interfaces
-              and web development. Each case study covers the problem, the implementation and the
-              limits of the evidence.
+              Projects across custom software, computer vision, voice interfaces and web
+              development. Each case study covers the problem, the implementation and the limits
+              of the evidence.
             </p>
             <p className="mt-5 border-t border-line pt-4 text-[10px] font-semibold uppercase tracking-[0.1em] text-muted">
               {projects.length} documented projects / more in progress

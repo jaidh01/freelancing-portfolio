@@ -213,7 +213,7 @@ export default async function InsightPage({ params }: InsightPageProps) {
                 <div className="mt-10 flex items-start gap-4 rounded-xl border border-line bg-surface p-5">
                   <div className="relative h-12 w-12 shrink-0 overflow-hidden rounded-full border border-line bg-paper-deep">
                     <Image
-                      src="/images/jai-dhingra.jpg"
+                      src="/images/jai-dhingra.png"
                       alt=""
                       fill
                       sizes="48px"

@@ -44,7 +44,7 @@ export function Logo({ className, light = false, compact = false }: LogoProps) {
               light ? "text-surface/50" : "text-muted"
             )}
           >
-            Digital product developer
+            Product builder
           </span>
         )}
       </span>

@@ -49,7 +49,7 @@ export function HeroComposition() {
             <div>
               <p className="text-[10px] font-bold tracking-[-0.02em]">Yoje</p>
               <p className="text-[7px] font-medium uppercase tracking-[0.1em] text-muted">
-                AI yoga instructor
+                Yoga pose detection
               </p>
             </div>
           </div>

@@ -12,7 +12,7 @@ The site is built so that every important page can be crawled, indexed and under
 | --- | --- |
 | Dedicated, indexable service pages | Seven pages under `/services/[slug]`, generated from `lib/services.ts`; each has its own copy, metadata, FAQs and structured data |
 | Unique titles and descriptions | Static pages use `createPageMetadata`; data-driven pages set `metaTitle` and `metaDescription`. `npm run seo:check` fails on duplicates |
-| Descriptive URLs | Static paths such as `/services/custom-software-development` and `/work/ai-medical-assistant`; no query-string page identities |
+| Descriptive URLs | Static paths such as `/services/custom-software-development` and `/work/algo-trienetra`; no query-string page identities |
 | Heading hierarchy | One `H1` per page; section `H2`s and card/article `H3`s; templates enforce the page title |
 | Internal linking | `relatedServices` / `relatedProjects` on services and insights, project cards, service cards, breadcrumbs, header and footer |
 | XML sitemap | `app/sitemap.ts` generates `/sitemap.xml` from the same content sources (23 URLs at last check) |

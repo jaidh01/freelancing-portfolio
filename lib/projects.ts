@@ -1,5 +1,6 @@
 export type ProjectFilter =
   | "Web Development"
+  | "Custom Software"
   | "AI / ML"
   | "Applications"
   | "Automation";
@@ -18,11 +19,18 @@ export type Project = {
   metaDescription: string;
   overview: string;
   cover: {
-    variant: "yoje" | "medical" | "call" | "dance" | "portfolio";
+    variant: "yoje" | "algo" | "call" | "dance" | "portfolio";
     alt: string;
     image?: string;
   };
   technologies: string[];
+  coreLabel?: string;
+  techSection?: {
+    eyebrow: string;
+    heading: string;
+    accent: string;
+    description?: string;
+  };
   role: string;
   problem: string[];
   solution: string[];
@@ -50,6 +58,7 @@ export type Project = {
 export const projectFilters: Array<"All" | ProjectFilter> = [
   "All",
   "Web Development",
+  "Custom Software",
   "AI / ML",
   "Applications",
   "Automation"
@@ -58,27 +67,27 @@ export const projectFilters: Array<"All" | ProjectFilter> = [
 export const projects: Project[] = [
   {
     slug: "yoje",
-    title: "Yoje — AI Yoga Instructor",
+    title: "Yoje — Yoga Pose Detection Software",
     shortTitle: "Yoje",
-    category: "AI / ML",
-    filters: ["AI / ML", "Applications"],
+    category: "Custom Software",
+    filters: ["Custom Software", "AI / ML", "Applications"],
     featured: true,
-    status: "Computer vision build",
+    status: "Independent build",
     period: "Pose analysis",
     tagline:
-      "A computer-vision yoga companion that reads body position from a camera and turns it into clear alignment feedback.",
-    metaTitle: "Yoje — AI Yoga Instructor Case Study — Jai Dhingra",
+      "Custom software for yoga pose detection that uses a camera to recognise body position and offer corrective alignment feedback.",
+    metaTitle: "Yoje — Yoga Pose Detection Software Case Study — Jai Dhingra",
     metaDescription:
-      "How Yoje uses computer vision to detect yoga poses from a live camera feed, visualise body keypoints and give corrective posture feedback.",
+      "A custom software project using computer vision to detect yoga poses from a camera, visualise body keypoints and give corrective posture feedback.",
     overview:
-      "Yoje explores how a camera can become a useful practice partner. The system detects a yoga pose from a live feed, maps the body's keypoints and returns feedback intended to make alignment easier to understand without a teacher in the room.",
+      "Yoje is custom software for yoga pose detection. It uses a camera feed to map body keypoints, identify supported poses and return feedback intended to make alignment easier to understand without a teacher in the room.",
     cover: {
       variant: "yoje",
       image: "/images/projects/yoje-sample.webp",
       alt: "Sample yoga pose frame used in the Yoje computer vision project"
     },
     technologies: ["Python", "OpenCV", "MediaPipe", "Computer Vision"],
-    role: "Computer vision, pose classification and interface",
+    role: "Custom software development, computer vision and interface",
     problem: [
       "At-home yoga videos can demonstrate a pose, but they cannot see the person following along. A camera-based tool has to understand body position, compare it with a target pose and communicate the difference without overwhelming the user.",
       "The challenge is not only detection accuracy. It is making the feedback timely, readable and useful during movement."
@@ -153,130 +162,110 @@ export const projects: Project[] = [
     ],
     resultsNote:
       "The public build documents Tree Pose and T Pose classification. No clinical or long-term training outcomes are claimed.",
-    links: {
-      github: "https://github.com/jaidh01/Yoga-pose-detection",
-      githubLabel: "View the pose detection source"
-    }
   },
   {
-    slug: "ai-medical-assistant",
-    title: "Post-Discharge Medical AI Assistant",
-    shortTitle: "Medical AI Assistant",
-    category: "AI / ML",
-    filters: ["AI / ML", "Applications", "Automation"],
+    slug: "algo-trienetra",
+    title: "Algo Trienetra — Algo Trading Platform",
+    shortTitle: "Algo Trienetra",
+    category: "Custom Software",
+    filters: ["Custom Software", "Applications", "Automation"],
     featured: true,
-    status: "Multi-agent RAG prototype",
-    period: "2025",
+    status: "Under testing · Pre-launch",
+    period: "2026",
     tagline:
-      "A citation-backed, multi-agent RAG prototype that helps patients make sense of post-discharge information.",
-    metaTitle:
-      "Post-Discharge Medical AI Assistant Case Study — Jai Dhingra",
+      "A custom algo-trading platform for Nifty 50, Sensex and ETH (Ethereum), currently under testing before launch.",
+    metaTitle: "Algo Trienetra — Algo Trading Platform Case Study — Jai Dhingra",
     metaDescription:
-      "A multi-agent RAG prototype for post-discharge questions, with patient report retrieval, nephrology citations and a web-search fallback.",
+      "Algo Trienetra is a custom algo-trading platform for Nifty 50, Sensex and ETH (Ethereum), currently under testing ahead of launch.",
     overview:
-      "A proof-of-concept application for post-discharge patient support. A receptionist agent retrieves the relevant dummy patient record and routes medical questions to a clinical agent that answers from nephrology references, with citations and a controlled web fallback.",
+      "Algo Trienetra is a custom software project for algorithmic trading across Nifty 50, Sensex and ETH (Ethereum). The platform is currently under testing before launch. This page documents the project scope and stage, not live trading performance.",
     cover: {
-      variant: "medical",
-      alt: "Interface study for the Post-Discharge Medical AI Assistant project"
+      variant: "algo",
+      alt: "Pre-launch interface study for the Algo Trienetra trading platform"
     },
-    technologies: [
-      "Python",
-      "LangGraph",
-      "FastAPI",
-      "FAISS",
-      "Hugging Face",
-      "Streamlit"
-    ],
-    role: "Agent architecture, retrieval pipeline, backend and interface",
+    technologies: ["Nifty 50", "Sensex", "ETH (Ethereum)"],
+    coreLabel: "Markets",
+    role: "Custom software development and pre-launch testing",
     problem: [
-      "Discharge instructions are dense at exactly the moment a patient or carer is least able to process them. Questions arrive later, away from the clinical team, and a general-purpose chatbot has no reliable context for the patient or the source material.",
-      "The system needed a defined route for patient data, a retrieval layer that could cite its sources, and an explicit boundary around when to fall back or defer."
+      "Trading across Indian indices and crypto often means moving between separate tools, charts and workflows. Algo Trienetra is being built as one custom platform for algorithmic trading across Nifty 50, Sensex and ETH (Ethereum).",
+      "The platform is still under testing. The priority is to validate the build before launch rather than present it as a finished trading product."
     ],
     solution: [
-      "The prototype uses two LangGraph agents. A receptionist agent handles the initial interaction, looks up a demo patient report and decides when a question requires clinical retrieval. The clinical agent runs a RAG workflow over nephrology reference material using FAISS and sentence-transformer embeddings.",
-      "Responses are designed to cite the retrieved material. Queries outside the available references can use a web-search tool, and the clinical agent is explicitly framed as an educational assistant rather than a substitute for medical advice."
+      "The project is a custom software build focused on three markets: Nifty 50, Sensex and ETH (Ethereum). The current version is being tested before release; implementation details and launch scope will only be documented once they are verified.",
+      "No live account, performance history or trading results are presented on this site. The case study is intentionally limited to the platform's scope and its current pre-launch status."
     ],
     features: [
       {
-        title: "Agent-based routing",
+        title: "Nifty 50",
         description:
-          "A receptionist agent manages intake and hands clinical questions to a specialised clinical agent."
+          "The platform is being built to support trading workflows for the Nifty 50 index."
       },
       {
-        title: "Patient report retrieval",
+        title: "Sensex",
         description:
-          "Looks up structured demo discharge records by patient name, with error handling for missing or ambiguous results."
+          "Trading workflows for the Sensex are part of the current build and test scope."
       },
       {
-        title: "Citation-backed RAG",
+        title: "ETH (Ethereum)",
         description:
-          "Retrieves nephrology reference passages from a FAISS vector store and includes sources in responses."
+          "The platform extends beyond Indian indices to ETH (Ethereum)."
       },
       {
-        title: "Web-search fallback",
+        title: "Pre-launch testing",
         description:
-          "Handles questions that fall outside the local reference set while making the fallback visible."
-      },
-      {
-        title: "Interaction logging",
-        description:
-          "Records agent handoffs, retrieval events and responses for review and debugging."
-      },
-      {
-        title: "FastAPI + Streamlit",
-        description:
-          "Separates the back-end logic from the demo interface so the workflow can be tested through a real API."
+          "The platform is currently under testing before launch. Live trading is not being claimed."
       }
     ],
     process: [
       {
-        title: "Model the conversation",
+        title: "Define the market scope",
         description:
-          "Define the roles, handoff boundary and tools needed for intake, patient lookup and clinical questions."
+          "Set the three target markets: Nifty 50, Sensex and ETH (Ethereum)."
       },
       {
-        title: "Build the retrieval layer",
+        title: "Build the platform",
         description:
-          "Chunk and embed the nephrology references, then store and query them through FAISS."
+          "Develop the custom software around the trading workflows required for those markets."
       },
       {
-        title: "Expose the workflow",
+        title: "Test before launch",
         description:
-          "Wrap the agent graph in a FastAPI backend and connect a Streamlit interface for testing."
+          "The current phase is testing. The platform has not been released as a live product."
       },
       {
-        title: "Add guardrails and logs",
+        title: "Prepare for release",
         description:
-          "Include citations, a medical disclaimer, fallback handling and timestamped interaction logs."
+          "Launch decisions, final scope and public documentation will follow only after testing is complete."
       }
     ],
+    techSection: {
+      eyebrow: "05 / Scope & stage",
+      heading: "Markets",
+      accent: "and status.",
+      description:
+        "The project is documented by what it covers today and where it stands, not by a technology stack or performance claims that are not public."
+    },
     techGroups: [
       {
-        label: "AI",
-        items: ["LangGraph", "RAG", "Hugging Face embeddings", "FAISS"]
+        label: "Markets",
+        items: ["Nifty 50", "Sensex", "ETH (Ethereum)"]
       },
       {
-        label: "Backend",
-        items: ["Python", "FastAPI", "SQLite / JSON", "Interaction logging"]
+        label: "Platform",
+        items: ["Custom software", "Algo trading", "Trading workflows"]
       },
       {
-        label: "Interface",
-        items: ["Streamlit", "Agent handoff", "Source citations"]
+        label: "Stage",
+        items: ["Under testing", "Pre-launch", "Not yet live"]
       }
     ],
     results: [
-      "A functioning two-agent conversation flow",
-      "Retrieval over nephrology references with source citations",
-      "Structured lookup across 25+ dummy patient reports",
-      "A web-search fallback for queries outside the local corpus",
-      "FastAPI backend and Streamlit interface running as a proof of concept"
+      "A custom trading platform covering Nifty 50, Sensex and ETH (Ethereum)",
+      "Currently under testing before launch",
+      "No live performance, returns or trading outcomes claimed"
     ],
     resultsNote:
-      "This is an educational proof of concept using dummy patient data. It has not been validated for clinical use, and no care outcomes are claimed.",
-    links: {
-      github: "https://github.com/jaidh01/multi-agent",
-      githubLabel: "View the medical assistant source"
-    }
+      "Algo Trienetra has not launched. This page does not claim live trading results, financial returns, uptime or execution quality."
   },
   {
     slug: "ai-call-assistant",
@@ -285,7 +274,7 @@ export const projects: Project[] = [
     category: "Applications",
     filters: ["AI / ML", "Applications", "Automation"],
     featured: true,
-    status: "Voice AI prototype",
+    status: "Independent build",
     period: "2025",
     tagline:
       "A real-time voice interface around a self-hosted language model, with speech input, spoken replies and a text fallback.",
@@ -387,22 +376,18 @@ export const projects: Project[] = [
     ],
     resultsNote:
       "The live demonstration tunnel was temporary. No speech-accuracy or user-adoption metrics are claimed for this prototype.",
-    links: {
-      github: "https://github.com/jaidh01/AI-Call-Assistant",
-      githubLabel: "View the call assistant source"
-    }
   },
   {
     slug: "ai-dance-performance-analysis",
     title: "AI Dance Performance Analysis",
-    shortTitle: "Dance Performance Analysis",
+    shortTitle: "AI Dance Performance Analysis",
     category: "AI / ML",
     filters: ["AI / ML", "Applications"],
     featured: true,
     status: "Computer vision exploration",
     period: "Independent study",
     tagline:
-      "An exploration of how pose extraction and sequence comparison can turn dance footage into structured movement feedback.",
+      "A video-analysis project that compares dance performances using pose extraction, movement analysis and timing-related signals.",
     metaTitle:
       "AI Dance Performance Analysis Case Study — Jai Dhingra",
     metaDescription:
@@ -601,6 +586,10 @@ export const projects: Project[] = [
     ]
   }
 ];
+
+export const homeSelectedProjects = ["yoje", "ai-dance-performance-analysis", "algo-trienetra"]
+  .map((slug) => projects.find((project) => project.slug === slug))
+  .filter((project): project is Project => Boolean(project));
 
 export const featuredProjects = projects.filter((project) => project.featured);
 

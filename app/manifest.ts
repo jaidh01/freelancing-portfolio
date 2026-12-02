@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Jai Dhingra — Digital Product Developer",
+    name: "Jai Dhingra — Product builder",
     short_name: "Jai Dhingra",
     description:
       "Websites, custom software, web applications and AI-powered products built by Jai Dhingra.",

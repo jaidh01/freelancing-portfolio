@@ -92,7 +92,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                 </span>
               </div>
               <h1 className="hero-reveal hero-reveal-delay-1 mt-7 max-w-[890px] text-[clamp(3rem,7.2vw,6.5rem)] font-display">
-                {titleMain}
+                {titleMain}{" "}
                 {titleSub && (
                   <span className="mt-1 block font-editorial-italic text-cobalt">
                     {titleSub}
@@ -158,7 +158,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
               ["Focus", project.category],
               ["Role", project.role],
               ["Stage", project.status],
-              ["Core stack", project.technologies.slice(0, 3).join(" · ")]
+              [project.coreLabel ?? "Core stack", project.technologies.slice(0, 3).join(" · ")]
             ].map(([label, value]) => (
               <div key={label} className="bg-surface p-5">
                 <p className="text-[8px] font-bold uppercase tracking-[0.12em] text-muted">
@@ -294,11 +294,18 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
         <section className="container-shell pb-20 md:pb-28">
           <div className="grid gap-12 border-t border-line pt-12 lg:grid-cols-[0.72fr_1.28fr] lg:gap-24">
             <div className="reveal">
-              <p className="eyebrow">05 / Tools</p>
+              <p className="eyebrow">{project.techSection?.eyebrow ?? "05 / Tools"}</p>
               <h2 className="mt-5 text-[clamp(2.2rem,4vw,3.4rem)] font-display">
-                Technologies{" "}
-                <span className="font-editorial-italic">used.</span>
+                {project.techSection?.heading ?? "Technologies"}{" "}
+                <span className="font-editorial-italic">
+                  {project.techSection?.accent ?? "used."}
+                </span>
               </h2>
+              {project.techSection?.description && (
+                <p className="mt-5 max-w-[320px] text-[12px] leading-relaxed text-muted">
+                  {project.techSection.description}
+                </p>
+              )}
             </div>
             <div className="reveal grid gap-8 sm:grid-cols-3">
               {project.techGroups.map((group) => (

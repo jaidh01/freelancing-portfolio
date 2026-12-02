@@ -51,8 +51,8 @@ const sections = [
     id: "no-professional-advice",
     title: "No professional advice",
     paragraphs: [
-      "Articles and notes on this site reflect general experience and opinion. They are not legal, financial or medical advice, and they are not a substitute for advice from a qualified professional who understands your situation.",
-      "The medical AI case study in particular describes an educational prototype built with dummy data. It is not a clinical product and must not be used for diagnosis, treatment or patient care."
+      "Articles and notes on this site reflect general experience and opinion. They are not legal or financial advice, and they are not a substitute for advice from a qualified professional who understands your situation.",
+      "Algo Trienetra is a custom software project under testing and has not launched. Nothing on this site is financial advice, a recommendation to trade or a claim of investment performance."
     ]
   },
   {

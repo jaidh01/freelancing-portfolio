@@ -224,7 +224,7 @@ export const services: Service[] = [
           "We define one core user journey and the minimum functionality needed to deliver it reliably. Everything else goes into a later-release list. This keeps the build honest and gets feedback sooner."
       }
     ],
-    relatedProjects: ["ai-medical-assistant", "yoje"],
+    relatedProjects: ["algo-trienetra", "yoje"],
     relatedServices: ["web-applications-dashboards", "api-automation", "deployment-maintenance"]
   },
   {
@@ -315,7 +315,7 @@ export const services: Service[] = [
           "Yes, where the visual task can be defined and tested. Depending on the problem, I may use pose estimation, image classification, segmentation or conventional image processing. I will recommend the simplest viable approach, not the most fashionable one."
       }
     ],
-    relatedProjects: ["ai-medical-assistant", "yoje", "ai-call-assistant"],
+    relatedProjects: ["yoje", "ai-call-assistant", "ai-dance-performance-analysis"],
     relatedServices: ["custom-software-development", "web-applications-dashboards", "api-automation"]
   },
   {
@@ -406,7 +406,7 @@ export const services: Service[] = [
           "You do. I set projects up so you retain access to the source code, accounts and infrastructure required to run the product."
       }
     ],
-    relatedProjects: ["ai-medical-assistant", "ai-call-assistant"],
+    relatedProjects: ["algo-trienetra", "ai-call-assistant"],
     relatedServices: ["custom-software-development", "api-automation", "deployment-maintenance"]
   },
   {
@@ -497,7 +497,7 @@ export const services: Service[] = [
           "The build should expect failure: clear logs, sensible retries, a visible error state and a way to recover. Silent automation is fragile automation."
       }
     ],
-    relatedProjects: ["ai-medical-assistant", "ai-call-assistant"],
+    relatedProjects: ["algo-trienetra", "ai-call-assistant"],
     relatedServices: ["custom-software-development", "web-applications-dashboards", "deployment-maintenance"]
   },
   {
@@ -588,7 +588,7 @@ export const services: Service[] = [
           "Yes. I set up projects so you retain control of the domain, hosting account and source repository. Handover is part of a responsible build."
       }
     ],
-    relatedProjects: ["ai-call-assistant", "ai-medical-assistant"],
+    relatedProjects: ["ai-call-assistant", "portfolio-studio-site"],
     relatedServices: ["website-design-development", "web-applications-dashboards", "api-automation"]
   },
   {
@@ -679,7 +679,7 @@ export const services: Service[] = [
           "Yes, with practical support such as content planning, creative direction and campaign structure. This works best when there is a clear brand point of view and a realistic publishing rhythm."
       }
     ],
-    relatedProjects: ["yoje", "ai-medical-assistant"],
+    relatedProjects: ["yoje", "portfolio-studio-site"],
     relatedServices: ["website-design-development", "deployment-maintenance", "custom-software-development"]
   }
 ];

@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     template: "%s"
   },
   description: siteConfig.description,
-  applicationName: `${siteConfig.name} — Digital Product Developer`,
+  applicationName: `${siteConfig.name} — Product builder`,
   authors: [{ name: siteConfig.name, url: siteConfig.url }],
   creator: siteConfig.name,
   publisher: siteConfig.name,
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     url: siteConfig.url,
-    siteName: `${siteConfig.name} — Digital Product Developer`,
+    siteName: `${siteConfig.name} — Product builder`,
     title: siteConfig.title,
     description: siteConfig.description,
     images: [
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
         url: "/api/og?title=Jai%20Dhingra&eyebrow=Digital%20product%20developer",
         width: 1200,
         height: 630,
-        alt: "Jai Dhingra — Digital Product Developer"
+        alt: "Jai Dhingra — Product builder"
       }
     ]
   },

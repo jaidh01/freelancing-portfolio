@@ -87,7 +87,7 @@ export const insights: Insight[] = [
     readingTime: "6 min read",
     topics: ["AI", "RAG", "Product"],
     relatedServices: ["ai-machine-learning", "custom-software-development"],
-    relatedProjects: ["ai-medical-assistant"],
+    relatedProjects: [],
     sections: [
       {
         paragraphs: [
@@ -126,7 +126,7 @@ export const insights: Insight[] = [
         heading: "Evaluate before scaling",
         paragraphs: [
           "A serious RAG build needs a small evaluation set: real questions, expected source material and a clear definition of what a good response looks like. Without that, improvements are guesses.",
-          "In my own medical assistant prototype, I used dummy patient data and a clinical disclaimer. That boundary was part of the design, not an afterthought. The system could demonstrate retrieval and agent routing while making clear that it was not a clinical tool.",
+          "In a RAG build, the boundary matters as much as the retrieval quality. Use representative test documents, show sources and make it clear when the system should defer. A prototype can demonstrate retrieval and agent routing without being presented as a production tool.",
           "That is the standard I would apply to any AI build: make the capability visible, make the limitation visible, and only then decide what it is safe to promise."
         ]
       }
@@ -147,7 +147,7 @@ export const insights: Insight[] = [
     readingTime: "5 min read",
     topics: ["Product", "Software", "MVP"],
     relatedServices: ["custom-software-development", "web-applications-dashboards"],
-    relatedProjects: ["ai-medical-assistant", "portfolio-studio-site"],
+    relatedProjects: ["algo-trienetra", "portfolio-studio-site"],
     sections: [
       {
         paragraphs: [

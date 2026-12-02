@@ -67,7 +67,7 @@ function YojeCover({ priority, sizes }: Pick<ProjectCoverProps, "priority" | "si
 
         <div className="mt-auto max-w-[55%]">
           <p className="text-[9px] font-semibold uppercase tracking-[0.19em] text-white/60">
-            AI movement companion
+            Yoga pose detection
           </p>
           <p className="mt-3 font-display text-[clamp(2.2rem,6.2vw,5.2rem)] leading-[0.88]">
             Yoje
@@ -196,94 +196,95 @@ function DanceCover() {
   );
 }
 
-function MedicalCover() {
+function AlgoCover() {
+  const markets = ["Nifty 50", "Sensex", "ETH"];
+
   return (
-    <div className="relative h-full w-full overflow-hidden bg-[#DDE7DE] text-[#152019]">
-      <GridLines />
-      <div className="absolute -right-20 -top-24 h-72 w-72 rounded-full border border-[#152019]/10" />
-      <div className="absolute -right-8 -top-12 h-48 w-48 rounded-full border border-[#152019]/10" />
-      <div className="relative flex h-full flex-col p-[5.5%]">
-        <div className="flex items-center justify-between text-[8px] font-semibold uppercase tracking-[0.16em] text-[#152019]/70">
-          <span>Document intelligence / 03</span>
-          <span className="flex items-center gap-1.5">
+    <div className="relative h-full w-full overflow-hidden bg-[#0E1310] text-[#F4F0E7]">
+      <GridLines light />
+      <div className="absolute -right-[12%] -top-[30%] h-[82%] w-[56%] rounded-full bg-[#2146E8]" />
+      <div className="absolute inset-x-0 bottom-0 h-[48%] bg-[linear-gradient(0deg,rgba(14,19,16,0.96),transparent)]" />
+
+      <svg
+        viewBox="0 0 600 300"
+        className="absolute bottom-[14%] right-0 h-[40%] w-[72%] opacity-70"
+        fill="none"
+        aria-hidden="true"
+      >
+        <path
+          d="M0 244C38 236 58 210 92 218C126 226 143 190 177 196C211 202 230 168 264 176C298 184 312 142 344 150C378 158 398 112 430 124C462 136 484 96 514 104C544 112 566 76 600 64"
+          stroke="#8EA0FF"
+          strokeWidth="2"
+          strokeLinecap="round"
+        />
+        <path
+          d="M0 264C40 258 66 238 100 244C134 250 158 220 192 226C226 232 250 204 284 210C318 216 344 186 378 192C412 198 440 168 472 174C508 180 546 146 600 140"
+          stroke="#D5653D"
+          strokeWidth="1.3"
+          strokeDasharray="4 6"
+          strokeLinecap="round"
+          opacity="0.9"
+        />
+        <circle cx="600" cy="64" r="4" fill="#F4F0E7" />
+        <circle cx="600" cy="64" r="9" stroke="#8EA0FF" strokeWidth="1" opacity="0.55" />
+      </svg>
+
+      <div className="absolute right-[5%] top-[13%] hidden w-[39%] rounded-[8px] border border-white/15 bg-[#141A16]/90 p-[3%] shadow-[0_24px_50px_-38px_rgba(0,0,0,0.9)] sm:block">
+        <div className="flex items-center justify-between text-[5.5px] font-semibold uppercase tracking-[0.12em] text-white/55">
+          <span>Test environment</span>
+          <span className="flex items-center gap-1">
             <span className="h-1 w-1 rounded-full bg-[#D5653D]" />
-            Proof of concept
+            Pre-launch
           </span>
         </div>
-
-        <div className="mt-[5%] grid min-h-0 flex-1 grid-cols-[0.34fr_0.66fr] gap-[3%]">
-          <div className="flex flex-col rounded-t-[8px] border border-black/10 bg-white/45 p-[7%]">
-            <p className="text-[6px] font-bold uppercase tracking-[0.13em] text-black/60">Demo record</p>
-            <div className="mt-3 space-y-1.5">
-              <div className="h-1.5 w-4/5 rounded-full bg-black/15" />
-              <div className="h-1.5 w-3/5 rounded-full bg-black/10" />
-            </div>
-            <div className="mt-4 space-y-1">
-              <div className="h-1 w-full rounded-full bg-black/[0.07]" />
-              <div className="h-1 w-5/6 rounded-full bg-black/[0.07]" />
-              <div className="h-1 w-2/3 rounded-full bg-black/[0.07]" />
-            </div>
-            <div className="mt-auto rounded-md border border-black/10 p-2">
-              <p className="text-[5.5px] uppercase tracking-[0.1em] text-black/60">Source mode</p>
-              <p className="mt-1 text-[7px] font-semibold">Nephrology references</p>
-            </div>
-          </div>
-
-          <div className="flex min-h-0 flex-col rounded-t-[10px] border border-black/10 bg-[#FCFAF6] shadow-[0_22px_40px_-36px_rgba(18,19,17,0.35)]">
-            <div className="flex items-center justify-between border-b border-black/10 px-[4%] py-[3%]">
-              <div className="flex items-center gap-1.5">
-                <span className="grid h-5 w-5 place-items-center rounded-md bg-[#152019] text-[7px] font-bold text-white">
-                  AI
-                </span>
-                <div>
-                  <p className="text-[7px] font-bold leading-tight">Post-discharge assistant</p>
-                  <p className="text-[5.5px] text-black/60">Multi-agent RAG prototype</p>
-                </div>
-              </div>
-              <span className="rounded-full border border-black/10 px-2 py-1 text-[5px] font-semibold uppercase tracking-[0.08em] text-black/60">
-                Educational
+        <div className="mt-2.5 space-y-1.5">
+          {markets.map((market) => (
+            <div
+              key={market}
+              className="flex items-center justify-between rounded-[4px] border border-white/10 bg-white/[0.03] px-2 py-1.5"
+            >
+              <span className="text-[6.5px] font-semibold tracking-[-0.01em]">{market}</span>
+              <span className="text-[5px] font-semibold uppercase tracking-[0.1em] text-[#A7B4FF]">
+                In test
               </span>
             </div>
+          ))}
+        </div>
+      </div>
 
-            <div className="flex flex-1 flex-col p-[4.5%]">
-              <div className="ml-auto max-w-[83%] rounded-lg rounded-tr-none bg-[#E8E3D9] px-3 py-2">
-                <p className="text-[7px] leading-relaxed">
-                  What should I pay attention to after discharge?
-                </p>
-              </div>
-              <div className="mt-3 max-w-[92%]">
-                <div className="flex items-center gap-1.5">
-                  <span className="h-1 w-1 rounded-full bg-[#2146E8]" />
-                  <p className="text-[5.5px] font-bold uppercase tracking-[0.12em] text-[#2146E8]">
-                    Clinical agent
-                  </p>
-                </div>
-                <div className="mt-2 space-y-1.5">
-                  <div className="h-1.5 w-full rounded-full bg-black/10" />
-                  <div className="h-1.5 w-[92%] rounded-full bg-black/10" />
-                  <div className="h-1.5 w-[74%] rounded-full bg-black/10" />
-                </div>
-                <div className="mt-3 flex flex-wrap gap-1">
-                  <span className="rounded-full border border-[#2146E8]/20 bg-[#2146E8]/[0.06] px-2 py-1 text-[5.5px] font-medium text-[#2146E8]">
-                    Source 01
-                  </span>
-                  <span className="rounded-full border border-[#2146E8]/20 bg-[#2146E8]/[0.06] px-2 py-1 text-[5.5px] font-medium text-[#2146E8]">
-                    Source 02
-                  </span>
-                </div>
-              </div>
-              <div className="mt-auto flex items-center gap-2 rounded-full border border-black/10 bg-white p-1.5">
-                <span className="pl-2 text-[6px] text-black/60">Ask about the discharge notes…</span>
-                <span className="ml-auto grid h-5 w-5 place-items-center rounded-full bg-[#152019] text-[8px] text-white">
-                  ↑
-                </span>
-              </div>
-            </div>
+      <div className="relative flex h-full flex-col p-[5.5%]">
+        <div className="flex items-center justify-between text-[7.5px] font-semibold uppercase tracking-[0.16em] text-white/80">
+          <span className="flex items-center gap-2">
+            <span className="h-1.5 w-1.5 rounded-full bg-[#8EA0FF]" />
+            Custom software / 03
+          </span>
+          <span className="text-white">Under testing</span>
+        </div>
+
+        <div className="mt-auto max-w-[62%] sm:max-w-[56%]">
+          <p className="text-[8px] font-semibold uppercase tracking-[0.17em] text-white/55">
+            Algorithmic trading platform
+          </p>
+          <p className="mt-2.5 font-display text-[clamp(2rem,5.2vw,4.6rem)] leading-[0.88]">
+            Algo
+            <span className="mt-1 block font-editorial-italic text-[0.92em] text-[#A7B4FF]">
+              Trienetra.
+            </span>
+          </p>
+          <div className="mt-3.5 flex flex-wrap gap-1.5">
+            {["Nifty 50", "Sensex", "ETH"].map((market) => (
+              <span
+                key={market}
+                className="rounded-full border border-white/15 px-2 py-1 text-[6px] font-semibold uppercase tracking-[0.08em] text-white/65"
+              >
+                {market}
+              </span>
+            ))}
           </div>
         </div>
 
-        <div className="mt-[3%] flex items-center justify-between text-[7px] uppercase tracking-[0.12em] text-[#152019]/70">
-          <span>LangGraph / FastAPI / FAISS</span>
+        <div className="mt-[5%] flex items-center justify-between border-t border-white/15 pt-2.5 text-[6.5px] font-medium uppercase tracking-[0.11em] text-white/60">
+          <span>Under testing / pre-launch</span>
           <span>Interface study</span>
         </div>
       </div>
@@ -429,7 +430,7 @@ export function ProjectCover({ project, className, priority = false, sizes = "(m
     >
       {project.cover.variant === "yoje" && <YojeCover priority={priority} sizes={sizes} />}
       {project.cover.variant === "dance" && <DanceCover />}
-      {project.cover.variant === "medical" && <MedicalCover />}
+      {project.cover.variant === "algo" && <AlgoCover />}
       {project.cover.variant === "call" && <CallCover />}
       {project.cover.variant === "portfolio" && <PortfolioCover />}
     </div>
